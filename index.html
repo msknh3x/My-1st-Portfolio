@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muskan - Software Engineering Student at UET Peshawar | Web Developer Portfolio. View projects, skills, experience, and certifications.">
+  <meta name="author" content="Muskan">
+  <meta name="keywords" content="Muskan, Software Engineering, UET Peshawar, Web Developer, Portfolio, UniHub, HTML, CSS, JavaScript">
+  <title>Muskan | Software Engineering Student & Web Developer</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Skip to content link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="#home" class="logo" aria-label="Muskan Portfolio Homepage">
+        <span class="logo-code">&lt;</span>Muskan<span class="logo-code"> /&gt;</span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light theme" type="button">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="nav-toggle" class="nav-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu" type="button">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>UET Peshawar Student</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Muskan</span>
+          </h1>
+          <p class="hero-subtitle">Software Engineering Student | Web Developer</p>
+          <p class="hero-description">
+            Passionate about building functional, user-centric web applications and exploring emerging software technologies at the University of Engineering and Technology (UET) Peshawar.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Work</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="socials-label">Connect with me:</span>
+            <a href="https://github.com/msknh3x" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Muskan's GitHub Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/muskan-khan-ba4330393/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Muskan's LinkedIn Profile">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="mailto:muskaan29899@gmail.com" class="social-link" aria-label="Send email to Muskan">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Developer Graphic Emblem Card -->
+        <div class="hero-visual">
+          <div class="visual-card">
+            <div class="avatar-emblem">
+              <div class="avatar-ring"></div>
+              <span class="avatar-initials">M</span>
+              <span class="avatar-status-badge" aria-label="Status: Available for learning & projects">
+                <span class="status-dot"></span>
+              </span>
+            </div>
+            <div class="code-snippet-box" aria-hidden="true">
+              <div class="code-header">
+                <span class="code-dot red"></span>
+                <span class="code-dot yellow"></span>
+                <span class="code-dot green"></span>
+                <span class="code-filename">developer_profile.js</span>
+              </div>
+              <pre class="code-body"><code><span class="token-keyword">const</span> student = {
+  name: <span class="token-string">"Muskan"</span>,
+  dept: <span class="token-string">"Software Engineering"</span>,
+  university: <span class="token-string">"UET Peshawar"</span>,
+  passion: [<span class="token-string">"Web Development"</span>, <span class="token-string">"Hackathons"</span>],
+  status: <span class="token-string">"Building practical solutions"</span>
+};</code></pre>
+            </div>
+            <div class="floating-tag tag-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+              <span>Clean Code</span>
+            </div>
+            <div class="floating-tag tag-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>UET Student</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card">
+            <div class="about-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3 class="about-card-title">Background & Goals</h3>
+            <p class="about-text">
+              Muskan is a Software Engineering student at UET Peshawar with a strong interest in web development and emerging technologies. She has skills in C++, Python, HTML, CSS, graphic design, and common productivity tools. She enjoys exploring new programming tools, participating in technical events and hackathons, and building practical solutions to real-world problems.
+            </p>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="stat-content">
+                <span class="stat-label">Institution</span>
+                <span class="stat-value">UET Peshawar</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+              </div>
+              <div class="stat-content">
+                <span class="stat-label">Primary Focus</span>
+                <span class="stat-value">Web & Software Dev</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="stat-content">
+                <span class="stat-label">Location</span>
+                <span class="stat-value">Peshawar, Pakistan</span>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              </div>
+              <div class="stat-content">
+                <span class="stat-label">Activities</span>
+                <span class="stat-value">Events & Hackathons</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Technical Competencies</span>
+          <h2 class="section-title">Skills & Knowledge</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Category -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skills-pill-list">
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                C++
+              </li>
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                Python
+              </li>
+            </ul>
+          </div>
+
+          <!-- Web Development Category -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <h3>Web</h3>
+            </div>
+            <ul class="skills-pill-list">
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                HTML
+              </li>
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                CSS
+              </li>
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                Web Development
+              </li>
+            </ul>
+          </div>
+
+          <!-- Design Category -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+              </div>
+              <h3>Design</h3>
+            </div>
+            <ul class="skills-pill-list">
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                Graphic Design
+              </li>
+            </ul>
+          </div>
+
+          <!-- Productivity Category -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" x2="21" y1="9" y2="9"/><line x1="9" x2="9" y1="21" y2="9"/></svg>
+              </div>
+              <h3>Productivity</h3>
+            </div>
+            <ul class="skills-pill-list">
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                Microsoft Excel
+              </li>
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                Microsoft Word
+              </li>
+              <li class="skill-pill">
+                <span class="pill-dot"></span>
+                Microsoft PowerPoint
+              </li>
+            </ul>
+          </div>
+
+          <!-- Areas of Interest Category -->
+          <div class="skill-category-card full-width-card">
+            <div class="category-header">
+              <div class="category-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <h3>Fields of Interest</h3>
+            </div>
+            <ul class="skills-pill-list">
+              <li class="skill-pill interest-pill">Web Development</li>
+              <li class="skill-pill interest-pill">Graphic Design</li>
+              <li class="skill-pill interest-pill">Cybersecurity</li>
+              <li class="skill-pill interest-pill">Artificial Intelligence</li>
+              <li class="skill-pill interest-pill">Emerging Technologies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2025 – Present</span>
+              <h3 class="timeline-title">Bachelor of Software Engineering</h3>
+              <h4 class="timeline-institution">University of Engineering and Technology (UET) Peshawar</h4>
+              <p class="timeline-desc">
+                Currently pursuing a undergraduate degree in Software Engineering, building foundational knowledge in computer programming, web technologies, computer systems, and software design principles.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2023 – 2025</span>
+              <h3 class="timeline-title">Intermediate in Pre-Engineering</h3>
+              <h4 class="timeline-institution">Peshawar Model Degree College Girls III</h4>
+              <p class="timeline-desc">
+                Completed pre-engineering studies with a focus on Mathematics, Physics, and Chemistry, establishing analytical and analytical reasoning skills prior to higher education.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Practical Exposure</span>
+          <h2 class="section-title">Experience</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Experience Card 1 -->
+          <article class="experience-card glass-card">
+            <div class="exp-header">
+              <div class="exp-badge">Conference Management</div>
+              <span class="exp-date">February 2026</span>
+            </div>
+            <h3 class="exp-title">Management Team</h3>
+            <h4 class="exp-organization">International Conference on Computational Intelligence & Internet of Things (ICCIIOT 2026)</h4>
+            <span class="exp-location">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Peshawar, Pakistan
+            </span>
+            <ul class="exp-responsibilities">
+              <li>Coordinated with team members for smooth event operations</li>
+              <li>Supported participant registration and communication</li>
+              <li>Assisted with event execution</li>
+              <li>Helped maintain an organized and professional conference environment</li>
+            </ul>
+          </article>
+
+          <!-- Experience Card 2 -->
+          <article class="experience-card glass-card">
+            <div class="exp-header">
+              <div class="exp-badge hackathon-badge">Hackathon Project</div>
+              <span class="exp-date">June 5–7, 2026</span>
+            </div>
+            <h3 class="exp-title">Solo Project Developer</h3>
+            <h4 class="exp-organization">Kiro Hackathon</h4>
+            <span class="exp-location">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              Remote, Pakistan
+            </span>
+            <ul class="exp-responsibilities">
+              <li>Independently designed and developed a software project</li>
+              <li>Applied programming and problem-solving skills</li>
+              <li>Managed planning, development, testing, and presentation during the hackathon</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Showcase</span>
+          <h2 class="section-title">Featured Project</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="featured-project-container">
+          <article class="featured-project-card">
+            <div class="project-tag-banner">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>Featured Academic Platform</span>
+            </div>
+
+            <div class="project-content-wrapper">
+              <div class="project-details">
+                <h3 class="project-title">UniHub</h3>
+                <p class="project-description">
+                  UniHub is a centralized platform designed to improve academic collaboration among university students. It allows students to share class notes, access past papers, participate in academic discussions, and discover internship opportunities through a modern and user-friendly interface.
+                </p>
+
+                <div class="project-contributions">
+                  <h4 class="contributions-heading">Key Contributions:</h4>
+                  <ul class="contributions-list">
+                    <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                      Independently designed and developed the platform
+                    </li>
+                    <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                      Implemented resource-sharing and community-discussion features
+                    </li>
+                    <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                      Focused on user experience, planning, and problem-solving
+                    </li>
+                    <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                      Created a responsive interface
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="project-tech-tags">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">UI/UX Design</span>
+                  <span class="tech-tag">Academic Hub</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="https://github.com/msknh3x/UET-HUB" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-github">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                    <span>View Repository on GitHub</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-preview-graphic">
+                <div class="project-mockup-frame">
+                  <div class="mockup-header">
+                    <span class="mockup-dot"></span>
+                    <span class="mockup-dot"></span>
+                    <span class="mockup-dot"></span>
+                    <span class="mockup-url">github.com/msknh3x/UET-HUB</span>
+                  </div>
+                  <div class="mockup-body">
+                    <div class="mockup-hero">
+                      <span class="mockup-title">UniHub Platform</span>
+                      <span class="mockup-subtitle">Student Notes • Past Papers • Discussion Forums</span>
+                    </div>
+                    <div class="mockup-cards">
+                      <div class="mockup-card">
+                        <span class="mockup-card-title">📚 Course Notes</span>
+                        <p class="mockup-card-sub">Centralized repository</p>
+                      </div>
+                      <div class="mockup-card">
+                        <span class="mockup-card-title">📝 Past Papers</span>
+                        <p class="mockup-card-sub">Exam archives</p>
+                      </div>
+                      <div class="mockup-card">
+                        <span class="mockup-card-title">💬 Discussions</span>
+                        <p class="mockup-card-sub">Peer learning</p>
+                      </div>
+                      <div class="mockup-card">
+                        <span class="mockup-card-title">💼 Internships</span>
+                        <p class="mockup-card-sub">Career portal</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certs-section" id="certifications">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Credentials & Courses</span>
+          <h2 class="section-title">Certifications</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Cert 1 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">May 22, 2026</span>
+              <h3 class="cert-name">Microsoft Learn Student Ambassadors Community</h3>
+              <p class="cert-issuer">Microsoft Learn Student Ambassadors</p>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">January 29, 2026</span>
+              <h3 class="cert-name">Prompt Engineering</h3>
+              <p class="cert-issuer">Simplilearn</p>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12 2.1 12a10 10 0 0 1 17.8-6.9Z"/></svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">March 15, 2026</span>
+              <h3 class="cert-name">Introduction to Generative AI</h3>
+              <p class="cert-issuer">Simplilearn</p>
+            </div>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">April 19, 2026</span>
+              <h3 class="cert-name">Introduction to Cyber Security</h3>
+              <p class="cert-issuer">Simplilearn</p>
+            </div>
+          </div>
+
+          <!-- Cert 5 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">Completed</span>
+              <h3 class="cert-name">Introduction to Artificial Intelligence</h3>
+              <p class="cert-issuer">Technical Training</p>
+            </div>
+          </div>
+
+          <!-- Cert 6 -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path></svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-date">April 18, 2026</span>
+              <h3 class="cert-name">The Basics of GitHub</h3>
+              <p class="cert-issuer">Software Excellence Society (SES)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info-wrapper">
+            <h3 class="contact-subtitle">Contact Information</h3>
+            <p class="contact-intro">
+              Feel free to reach out for academic collaborations, project discussions, or networking opportunities.
+            </p>
+
+            <div class="info-cards-list">
+              <a href="mailto:muskaan29899@gmail.com" class="info-card">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">Email</span>
+                  <span class="info-val">muskaan29899@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/muskan-khan-ba4330393/" target="_blank" rel="noopener noreferrer" class="info-card">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">LinkedIn</span>
+                  <span class="info-val">muskan-khan-ba4330393</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/msknh3x" target="_blank" rel="noopener noreferrer" class="info-card">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">GitHub</span>
+                  <span class="info-val">msknh3x</span>
+                </div>
+              </a>
+
+              <div class="info-card no-hover">
+                <div class="info-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="info-details">
+                  <span class="info-label">Location</span>
+                  <span class="info-val">Peshawar, Pakistan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Form Column -->
+          <div class="contact-form-wrapper glass-card">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="user-name" class="form-label">Name <span class="required-star">*</span></label>
+                <input type="text" id="user-name" name="name" class="form-input" placeholder="Your Full Name" required aria-required="true">
+                <span class="form-error-msg" id="name-error">Please enter your name</span>
+              </div>
+
+              <div class="form-group">
+                <label for="user-email" class="form-label">Email <span class="required-star">*</span></label>
+                <input type="email" id="user-email" name="email" class="form-input" placeholder="your.email@example.com" required aria-required="true">
+                <span class="form-error-msg" id="email-error">Please enter a valid email address</span>
+              </div>
+
+              <div class="form-group">
+                <label for="user-message" class="form-label">Message <span class="required-star">*</span></label>
+                <textarea id="user-message" name="message" class="form-textarea" rows="5" placeholder="Write your message here..." required aria-required="true"></textarea>
+                <span class="form-error-msg" id="message-error">Please enter your message</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7z"/><path d="M22 2 11 13"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Form Feedback Modal -->
+  <div id="form-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-box glass-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close message dialog" type="button">&times;</button>
+      <div class="modal-icon-success">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h3 id="modal-title" class="modal-title">Thank You!</h3>
+      <p id="modal-message" class="modal-message">
+        Your message has been processed successfully. This is a portfolio demonstration message. For direct inquiries, please contact Muskan at <a href="mailto:muskaan29899@gmail.com">muskaan29899@gmail.com</a>.
+      </p>
+      <button type="button" class="btn btn-primary modal-ok-btn" id="modal-ok-btn">Got It!</button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Scroll back to top of page" type="button">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-code">&lt;</span>Muskan<span class="logo-code"> /&gt;</span>
+        </a>
+        <p class="footer-desc">Software Engineering Student at UET Peshawar | Web Developer</p>
+      </div>
+
+      <div class="footer-nav">
+        <h4 class="footer-nav-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <h4 class="footer-nav-title">Connect</h4>
+        <div class="footer-social-icons">
+          <a href="https://github.com/msknh3x" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/muskan-khan-ba4330393/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:muskaan29899@gmail.com" aria-label="Send Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>&copy; 2026 Muskan. Built for Software Engineering Portfolio Assignment at UET Peshawar.</p>
+        <p class="footer-tech">HTML5 • CSS3 • Vanilla JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="./script.js"></script>
+</body>
+</html>
